@@ -1,0 +1,206 @@
+/* .app {
+    background-color: #f7fafc; 
+}
+
+.dnavbar {
+    width:100vw;
+    background-color: #fff; 
+    padding: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    color: #333;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-top: 1.5rem;
+    margin-left: 1.5rem;
+}
+
+.search-container {
+    display: flex;
+    /* position: relative; 
+    margin-left: 15rem;
+}
+
+.search-input {
+    margin-left: 10rem;
+    padding-left: 1rem;
+    padding-right: 2.5rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-radius: 9999px; 
+    border: 1px solid #333;
+    outline: none;
+}
+
+.search-icon {
+    position: absolute;
+    right: 0.75rem;
+    top: 50%;
+    transform: translateY(-40%);
+    color: #a0aec0; 
+}
+
+.navbar-right {
+    display: flex;
+    gap: 1.5rem;
+    color: #333;
+    margin-right: 2rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    transition: text-decoration 0.2s;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+.secondary-nav {
+<<<<<<< HEAD
+    background-color: #edf2f7; /* Tailwind's gray-200 
+    padding: 0.5rem;
+    display: flex;
+    justify-content: space-around;
+    color: #4a5568; /* Tailwind's gray-700 
+}
+
+.secondary-link {
+    text-decoration: none;
+    color: #4a5568; /* Tailwind's gray-700 
+    transition: text-decoration 0.2s;
+}
+
+.secondary-link:hover {
+    text-decoration: underline;
+}
+
+.main-content {
+    padding: 1rem;
+}
+
+.dashboard-content {
+    padding: 20px;
+  }
+  
+  .match-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .match-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 16px;
+    width: 250px;
+  }
+   */.app {
+    background-color: #f7fafc; 
+}
+
+.dnavbar {
+    width:100vw;
+    background-color: #fff; 
+    padding: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    color: #333;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-top: 1.5rem;
+    margin-left: 1.5rem;
+}
+
+.search-container {
+    display: flex;
+    /* position: relative; */
+    margin-left: 15rem;
+}
+
+.search-input {
+    margin-left: 10rem;
+    padding-left: 1rem;
+    padding-right: 2.5rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-radius: 9999px; 
+    border: 1px solid #333;
+    outline: none;
+}
+
+.search-icon {
+    position: absolute;
+    right: 0.75rem;
+    top: 50%;
+    transform: translateY(-40%);
+    color: #a0aec0; 
+}
+
+.navbar-right {
+    display: flex;
+    gap: 1.5rem;
+    color: #333;
+    margin-right: 2rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    transition: text-decoration 0.2s;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+.secondary-nav {
+    /* background-color: #e2e8f0; 
+    padding: 2rem;
+    display: flex;
+    justify-content: space-around; */
+
+    background-color: #e2e8f0; 
+    padding: 2rem;
+    display: flex;
+    justify-content: space-around;
+
+    color: #4a5568; 
+    font-size: 20px;
+}
+
+.secondary-link {
+    text-decoration: none;
+    color: #4a5568; /* Tailwind's gray-700 */
+    transition: text-decoration 0.2s;
+}
+
+.secondary-link:hover {
+    text-decoration: underline;
+}
+
+.main-content {
+    padding: 1rem;
+}

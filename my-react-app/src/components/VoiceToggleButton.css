@@ -1,0 +1,14 @@
+/* src/components/VoiceToggleButton.css */
+.voice-toggle-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #ffa07a;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+    z-index: 1000;
+  }
+  

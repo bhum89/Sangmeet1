@@ -1,0 +1,360 @@
+/* .register-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    background-color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+  }
+  
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .logo {
+    width: 70px;
+    height: 70px;
+  }
+  
+  h2 {
+    color: #ff6b6b; /* Coral color for header 
+    font-size: 40px;
+  }
+  
+  .register-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  
+  .form-group label {
+    width: 40%; /* Adjust width as needed 
+    font-weight: bold;
+    margin-right: 10px; /* Space between label and input 
+  }
+  
+  .form-group input[type="email"],
+  .form-group input[type="password"],
+  .form-group input[type="text"],
+  .form-group input[type="date"],
+  .form-group input[type="tel"],
+  .form-group input[type="file"] {
+    width: 60%; /* Adjust width as needed 
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+  
+  .toggle-switch {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0 20px;
+  }
+  
+  .toggle-switch span {
+    color: #333;
+  }
+  
+  .toggle-switch input[type="checkbox"] {
+    appearance: none;
+    width: 40px;
+    height: 20px;
+    background: #ddd;
+    border-radius: 10px;
+    position: relative;
+    outline: none;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .toggle-switch input[type="checkbox"]:checked {
+    background: #ff6b6b; /* Coral color 
+  }
+  
+  .toggle-switch input[type="checkbox"]:before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 16px;
+    height: 16px;
+    background: #fff;
+    border-radius: 50%;
+    transition: left 0.3s;
+  }
+  
+  .toggle-switch input[type="checkbox"]:checked:before {
+    left: 22px;
+  }
+  
+  .register-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  .register-button:hover {
+    background-color: #ff5757; /* Darker coral color for hover 
+  }
+   */
+
+   .register-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #fff8f0; 
+    font-family: 'Georgia', serif;
+    color: #333;
+  }
+  
+  .rheader {
+    margin-top: 15px;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  h2 {
+    color: #333; 
+    font-size: 40px;
+    margin: 0;
+  }
+  
+  .register-form {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 50px 60px;
+    width: 100%;
+    max-width: 800px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+  }
+  
+  .form-group label {
+    width: 35%;
+    font-weight: bold;
+    margin-right: 10px;
+  }
+  
+  .form-group input[type="email"],
+  .form-group input[type="password"],
+  .form-group input[type="text"],
+  .form-group input[type="date"],
+  .form-group input[type="tel"],
+  .form-group input[type="file"] {
+    width: 65%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: border 0.3s ease;
+  }
+  
+  .form-group input:focus {
+    border-color: black;
+    outline: none;
+  }
+  
+  .toggle-switch {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0 20px;
+  }
+  
+  .toggle-switch span {
+    color: #333;
+  }
+  
+  .toggle-switch input[type="checkbox"] {
+    appearance: none;
+    width: 40px;
+    height: 20px;
+    background: #ddd;
+    border-radius: 10px;
+    position: relative;
+    outline: none;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .toggle-switch input[type="checkbox"]:checked {
+    background: #fc8eac;
+  }
+  
+  .toggle-switch input[type="checkbox"]:before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 16px;
+    height: 16px;
+    background: #fff;
+    border-radius: 50%;
+    transition: left 0.3s;
+  }
+  
+  .toggle-switch input[type="checkbox"]:checked:before {
+    left: 22px;
+  }
+  
+  .pvbutton {
+    width: 100%;
+    padding: 14px;
+    background-color: white;
+    color: black;
+    border: 1px solid #333;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 25px;
+    transition: background 0.3s ease;
+  }
+/* 
+.register-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #fff8f0; 
+  font-family: 'Georgia', serif;
+  color: #333;
+}
+
+.rheader {
+  margin-top: 15px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+h2 {
+  color: #333; 
+  font-size: 40px;
+  margin: 0;
+}
+
+.register-form {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 50px 60px;
+  width: 100%;
+  max-width: 800px; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  width: 35%;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group input[type="tel"],
+.form-group input[type="file"] {
+  width: 65%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: black;
+  outline: none;
+}
+
+.toggle-switch {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0 20px;
+}
+
+.toggle-switch span {
+  color: #333;
+}
+
+.toggle-switch input[type="checkbox"] {
+  appearance: none;
+  width: 40px;
+  height: 20px;
+  background: #ddd;
+  border-radius: 10px;
+  position: relative;
+  outline: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.toggle-switch input[type="checkbox"]:checked {
+  background: #fc8eac;
+}
+
+.toggle-switch input[type="checkbox"]:before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background: #fff;
+  border-radius: 50%;
+  transition: left 0.3s;
+}
+
+.toggle-switch input[type="checkbox"]:checked:before {
+  left: 22px;
+}
+
+.pvbutton {
+  width: 100%;
+  padding: 14px;
+  background-color: white;
+  color: black;
+  border: 1px solid #333;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 25px;
+  transition: background 0.3s ease;
+}
+ */

@@ -1,0 +1,193 @@
+body{
+  font-family: Georgia,serif;
+  background-color: #fff8f0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.mheader {
+  background-color: #fff;
+  color: #333;
+  font-size: 20px;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px 50px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mwebsite-name {
+  margin: 0;
+  font-family: 'Georgia', serif;
+}
+
+.mprofile-title {
+  text-align: left;
+  font-size: 18px;
+  color: #333;
+}
+
+.mprofile-title h2 {
+  margin: 5px 0;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.my-profile-container {
+  width: 100%;
+  margin-top: 100px; 
+}
+
+
+.mpintro-text {
+  text-align: center;
+  margin: 170px 0 20px; 
+  font-size: 18px;
+  color: #333;
+}
+
+
+.mpquestionnaire {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.mpquestion-box {
+  background-color: white;
+  padding: 60px; 
+  width: 95%; 
+  max-width: 1300px; 
+  margin: 30px 0; 
+  border-radius: 12px; 
+  border: 1px solid #333;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.1); 
+  text-align: left;
+}
+
+
+.mpquestion-text {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.mpoptions {
+  display: flex;
+  flex-direction: column;
+}
+
+.options label {
+  margin: 10px 0;
+}
+
+.pp-button {
+  background-color: #333; 
+  color: white;
+  font-weight: bold;
+  padding: 1rem 2rem;             
+  font-size: 1.1rem;              
+  border: none;
+  border-radius: 12px;            
+  margin: 2rem auto;              
+  display: block;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+
+.toggle-buttons {
+  display: flex;
+  margin-left: 1100px;
+  gap: 10px;
+}
+
+.toggle-btn {
+  padding: 8px 16px;
+  background-color: white;
+  color: #333;
+  border: 2px solid #333;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.toggle-btn:hover {
+  /* background-color: #2980b9; */
+  color: #333;
+  border-color: #333;
+}
+
+
+.text-input-container {
+  margin-top: 20px;
+}
+
+textarea {
+  /* width: 100%;
+  min-height: 120px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc; */
+  width: 100%;
+  min-height: 120px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  resize: vertical;
+}
+
+textarea:focus {
+  border-color: #333;
+  outline: none;
+}
+
+.msubmit-button {
+  /* margin-top: 30px;
+  width: 100%;
+  background-color: #fff;
+  color: #333;
+  font-size: 18px;
+  padding: 10px;
+  border: 1px solid;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s; */
+  margin-top: 30px;
+  width: 100%;
+  background-color: #faa5a5;
+  color: white;
+  font-size: 18px;
+  padding: 12px;
+  border: 1px solid #222;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+/* .submit-button:hover {
+  background-color: #c4b177;
+} */
+.msubmit-button:hover {
+  background-color: #df6161;
+  border-color: #222;
+}
+
+.msubmit-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}

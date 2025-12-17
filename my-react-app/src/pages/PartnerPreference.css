@@ -1,0 +1,250 @@
+body {
+
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  
+  /* .partner-preference-container {
+    width: 100%;
+    margin-top: 80px;
+  }
+  
+  .pheader {
+    background-color: #f56565;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-size: 24px;
+    width: 100vw;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-left: 20px;
+  }
+  
+  .website-name {
+    margin: 0;
+    font-family: 'Beau Rivage', cursive;
+  }
+  
+  .intro-text {
+    text-align: center;
+    margin: 130px 0 20px;
+    font-size: 18px;
+    color: #333;
+  }
+  
+  .questionnaire {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    width: 100%;
+  }
+  
+  .question-box {
+    background-color: white;
+    padding: 40px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: left;
+  }
+  
+  .question-text {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+  
+  .options {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .options label {
+    margin: 10px 0;
+  }
+  
+  .d-button {
+    background-color: #333; 
+    color: white;
+    font-weight: bold;
+    padding: 1rem 2rem;             
+    font-size: 1.1rem;              
+    border: none;
+    border-radius: 12px;          
+    margin: 2rem auto;            
+    display: block;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+} */
+
+.partner-preference-container {
+  width: 100%;
+  margin-top: 80px;
+}
+
+.pheader {
+  background-color: #fff;
+  color: #333;
+  padding: 15px;
+  text-align: left;
+  font-size: 20px;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding-left: 20px;
+}
+
+.website-name {
+  margin: 0;
+  font-family: 'Georgia',serif;
+}
+
+.intro-text {
+  text-align: center;
+  margin: 170px 0 20px;
+  font-size: 18px;
+  color: #333;
+}
+
+.questionnaire {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.question-box {
+  background-color: white;
+  padding: 40px;
+  width: 90%;
+  max-width: 1200px;
+  margin: 20px 0;
+  border: 1px solid #333;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.question-text {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+}
+
+.options label {
+  margin: 10px 0;
+}
+
+.d-button {
+  background-color: #333; 
+  color: white;
+  font-weight: bold;
+  padding: 1rem 2rem;             
+  font-size: 1.1rem;              
+  border: none;
+
+  border-radius: 12px;          
+  margin: 2rem auto;            
+  display: block;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+  }
+
+  .buttons {
+    margin: 15px 0 15px 1100px;
+  }
+  
+  .toggle-button {
+    margin: 5px;
+    padding: 8px 12px;
+    background-color: #fff;
+    color: #333;
+    border: 1px solid #333;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .toggle-button:hover {
+    background-color: #f4f4f4;
+  }
+  
+ 
+  
+  .text-input-container {
+    margin-top: 20px;
+  }
+  
+  textarea {
+    /* width: 100%;
+    height: 100px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 10px; */
+    width: 100%;
+    min-height: 120px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    resize: vertical;
+  }
+  
+  textarea:focus {
+    border-color: #333;
+    outline: none;
+  }
+
+  .submit-button {
+    /* margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #333;
+    font-size: 18px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    cursor: pointer; */
+    margin-top: 30px;
+  width: 100%;
+  background-color: #faa5a5;
+  color: white;
+  font-size: 18px;
+  padding: 12px;
+  border: 1px solid #222;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  }
+  
+  .submit-button:hover {
+    background-color: #df6161;
+    border-color: #222;
+  }
+  .submit-button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+  }
+  
+  /* .submit-button:hover:not(:disabled) {
+    background-color: #218838;
+  } */
+  
