@@ -247,7 +247,7 @@ function RegisterPage() {
         </div>
 
         {/* Gender */}
-        <div className="form-group">
+        {/* <div className="form-group">
           <label>Gender</label>
           <input
             type="text"
@@ -256,8 +256,21 @@ function RegisterPage() {
             onChange={handleChange}
             required
           />
-        </div>
-
+        </div> */}
+<div className="form-group">
+  <label>Gender</label>
+  <select
+    name="Gender"
+    value={formData.Gender}
+    onChange={handleChange}
+    required
+  >
+    <option value="">Select Gender</option>
+    <option value="Male">Male</option>
+    <option value="Female">Female</option>
+    <option value="Other">Other</option>
+  </select>
+</div>
         {/* Height */}
         <div className="form-group">
           <label>Height</label>
